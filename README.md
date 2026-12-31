@@ -38,7 +38,7 @@ I am an AI and backend engineer, and a CSE (Generative AI) student at Lovely Pro
 
 ### What each one shows
 
-| Project | Result you can check |
+| Project | Result |
 |---|---|
 | [Short-Answer Grader](https://github.com/Sriram2272/short-answer-grader) | With a Claude judge, 0.79 agreement with the human score (QWK) on 303 benchmark answers. Two human graders reach 0.52 with each other on the same answers. |
 | [Expense Auditor](https://github.com/Sriram2272/expense-auditor) | 20 of 20 checks passed in a [live run with real models](https://github.com/Sriram2272/expense-auditor/tree/main/docs/live-results). |
